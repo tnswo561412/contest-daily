@@ -16,9 +16,9 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 12
+    "new_items_added_this_run": 2
   },
-  "generated_at": "2026-12-04 14:28:25 KST",
+  "generated_at": "2026-12-04 23:03:10 KST",
   "count": 50,
   "counts_by_status": {
     "open": 10,
@@ -39,7 +39,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612030032",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -54,22 +54,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030037",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
-      "is_current": true
-    },
-    {
-      "title": "더마드라이 AI디어 영상 광고 공모전",
-      "category": "사진•영상•영화제",
-      "host": "(주)트루석세스헬스앤메디컬",
-      "target": "대학생",
-      "reception_period": "12.02~12.20",
-      "evaluation_period": "12.21~12.23",
-      "announcement_date": "12.24",
-      "status_day": "D-16",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612030028",
-      "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -84,7 +69,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202611260031",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -99,7 +84,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -114,7 +99,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611260019",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
+      "is_current": true
+    },
+    {
+      "title": "Curieus Biosimulation Exercise 2027 (CUBE 2027) 참가자 모집",
+      "category": "학문•과학•IT",
+      "host": "커넥츠",
+      "target": "고등학생 , 대학생 , 대학원생 , 일반인",
+      "reception_period": "12.01~12.31",
+      "evaluation_period": "01.14~01.21",
+      "announcement_date": "01.22",
+      "status_day": "D-27",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612040054",
+      "first_seen_at": "2026-12-04 23:03:10 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -129,7 +129,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612030036",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
+      "is_current": true
+    },
+    {
+      "title": "통합 진에어 항공기 디자인 & 음원 공모전",
+      "category": "미술•디자인•웹툰",
+      "host": "진에어",
+      "target": "대학생 , 일반인 , 해당자 ▶",
+      "reception_period": "12.02~12.31",
+      "evaluation_period": "01.01~01.24",
+      "announcement_date": "01.29",
+      "status_day": "D-27",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612040053",
+      "first_seen_at": "2026-12-04 23:03:10 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -144,7 +159,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611260040",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -159,22 +174,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030038",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
-      "is_current": true
-    },
-    {
-      "title": "이상한 나라의 백설공주 챕터1 스토리 BGM 공모",
-      "category": "음악•콩쿠르•댄스",
-      "host": "Sesi Studio",
-      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "11.28~12.12",
-      "evaluation_period": "11.28~12.12",
-      "announcement_date": "12.16",
-      "status_day": "D-8",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030026",
-      "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -189,7 +189,7 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030031",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
@@ -204,7 +204,7 @@
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030034",
       "first_seen_at": "2026-12-04 14:28:25 KST",
-      "last_seen_at": "2026-12-04 14:28:25 KST",
+      "last_seen_at": "2026-12-04 23:03:10 KST",
       "is_current": true
     },
     {
