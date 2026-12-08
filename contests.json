@@ -16,17 +16,32 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 5
+    "new_items_added_this_run": 4
   },
-  "generated_at": "2026-12-08 09:41:38 KST",
+  "generated_at": "2026-12-08 20:43:38 KST",
   "count": 50,
   "counts_by_status": {
-    "open": 5,
-    "upcoming": 4,
-    "other_current": 3,
+    "open": 8,
+    "upcoming": 3,
+    "other_current": 1,
     "archived": 38
   },
   "items": [
+    {
+      "title": "커뮤니버시티 AI 공모전 「우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다」",
+      "category": "사진•영상•영화제",
+      "host": "전남대학교 앵커사업단",
+      "target": "해당자 ▶",
+      "reception_period": "12.07~12.22",
+      "evaluation_period": "12.23~01.04",
+      "announcement_date": "01.06",
+      "status_day": "D-14",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612070043",
+      "first_seen_at": "2026-12-08 20:43:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
+      "is_current": true
+    },
     {
       "title": "음악극 [1919필라델피아] - 오디션",
       "category": "요리•뷰티•배우•오디션",
@@ -39,7 +54,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202611300014",
       "first_seen_at": "2026-12-08 09:41:38 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -54,7 +69,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612040062",
       "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -69,7 +84,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612070023",
       "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -84,7 +99,37 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612040040",
       "first_seen_at": "2026-12-08 09:41:38 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
+      "is_current": true
+    },
+    {
+      "title": "스노우 트레일 런 태백 2027",
+      "category": "스포츠",
+      "host": "태백철인3종협회",
+      "target": "일반인",
+      "reception_period": "11.25~12.31",
+      "evaluation_period": "01.23~01.24",
+      "announcement_date": "01.24",
+      "status_day": "D-23",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202611300007",
+      "first_seen_at": "2026-12-08 20:43:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
+      "is_current": true
+    },
+    {
+      "title": "제2회 어린이 킥보드&자전거 안전 그림 그리기 대회",
+      "category": "미술•디자인•웹툰",
+      "host": "주식회사 아른",
+      "target": "유치원 , 초등학생",
+      "reception_period": "11.19~12.31",
+      "evaluation_period": "01.01~01.31",
+      "announcement_date": "02.03",
+      "status_day": "D-23",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612070041",
+      "first_seen_at": "2026-12-08 20:43:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -99,7 +144,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612040039",
       "first_seen_at": "2026-12-08 09:41:38 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -114,7 +159,7 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612070003",
       "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -129,7 +174,7 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611270034",
       "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
@@ -144,67 +189,22 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612070036",
       "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
-      "title": "2027 5·18문학상 신인상 공모",
-      "category": "문학•문예",
-      "host": "5·18기념재단, 한국작가회의, 문학들",
-      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "03.02~03.11",
-      "evaluation_period": "04.01~04.30",
-      "announcement_date": "05.04",
-      "status_day": "D-93",
-      "status_text": "접수예정",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040052",
-      "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
-      "is_current": true
-    },
-    {
-      "title": "신규 이머시브 공연 <클럽 지옥> 배우 모집",
-      "category": "요리•뷰티•배우•오디션",
-      "host": "주식회사그레가",
-      "target": "일반인",
-      "reception_period": "11.29~12.10",
-      "evaluation_period": "11.29~12.10",
-      "announcement_date": "-",
-      "status_day": "D-2",
-      "status_text": "마감임박",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202611300011",
-      "first_seen_at": "2026-12-08 09:41:38 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
-      "is_current": true
-    },
-    {
-      "title": "연극 <SO YOUNG> 한국 초연 오디션",
-      "category": "요리•뷰티•배우•오디션",
-      "host": "BRUSH Theatre",
-      "target": "일반인",
-      "reception_period": "11.28~12.11",
-      "evaluation_period": "11.28~12.11",
-      "announcement_date": "-",
-      "status_day": "D-3",
-      "status_text": "마감임박",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202611300013",
-      "first_seen_at": "2026-12-08 09:41:38 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
-      "is_current": true
-    },
-    {
-      "title": "우리 동네 무명(無名) 공간 명칭 공모",
-      "category": "네이밍•슬로건",
-      "host": "가평군",
-      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "12.04~12.14",
-      "evaluation_period": "12.04~12.14",
-      "announcement_date": "12.31",
+      "title": "뮤즈월드음악 전국장학콩쿠르",
+      "category": "음악•콩쿠르•댄스",
+      "host": "뮤즈월드음악",
+      "target": "유치원 , 초등학생 , 중학생 , 고등학생 , 일반인",
+      "reception_period": "11.01~12.14",
+      "evaluation_period": "12.19",
+      "announcement_date": "12.19",
       "status_day": "D-6",
       "status_text": "마감임박",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612070008",
-      "first_seen_at": "2026-12-07 20:21:35 KST",
-      "last_seen_at": "2026-12-08 09:41:38 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612040024",
+      "first_seen_at": "2026-12-08 20:43:38 KST",
+      "last_seen_at": "2026-12-08 20:43:38 KST",
       "is_current": true
     },
     {
