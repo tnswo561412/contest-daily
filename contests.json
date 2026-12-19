@@ -18,7 +18,7 @@
     "site_total_pages_detected": 1,
     "new_items_added_this_run": 0
   },
-  "generated_at": "2026-12-19 20:41:17 KST",
+  "generated_at": "2026-12-20 01:44:45 KST",
   "count": 50,
   "counts_by_status": {
     "open": 10,
@@ -28,18 +28,18 @@
   },
   "items": [
     {
-      "title": "종로구의회 홍보용 캐릭터 공모전",
-      "category": "미술•디자인•웹툰",
-      "host": "종로구의회",
-      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "12.02~12.29",
-      "evaluation_period": "12.30~01.28",
-      "announcement_date": "01.29",
+      "title": "Dobogo AI Series Awards 2027 (도보고 AI 시리즈 어워즈 2027)",
+      "category": "사진•영상•영화제",
+      "host": "Dobogo (Fana AI)",
+      "target": "대학생 , 대학원생 , 일반인 , 외국인",
+      "reception_period": "12.04~12.30",
+      "evaluation_period": "01.04~03.01",
+      "announcement_date": "03.05",
       "status_day": "D-10",
       "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035",
-      "first_seen_at": "2026-12-18 13:39:31 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612160045",
+      "first_seen_at": "2026-12-17 18:25:48 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -50,26 +50,11 @@
       "reception_period": "12.09~04.04",
       "evaluation_period": "04.11",
       "announcement_date": "04.11",
-      "status_day": "D-106",
+      "status_day": "D-105",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612100010",
       "first_seen_at": "2026-12-18 13:39:31 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
-      "is_current": true
-    },
-    {
-      "title": "Dobogo AI Series Awards 2027 (도보고 AI 시리즈 어워즈 2027)",
-      "category": "사진•영상•영화제",
-      "host": "Dobogo (Fana AI)",
-      "target": "대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "12.04~12.30",
-      "evaluation_period": "01.04~03.01",
-      "announcement_date": "03.05",
-      "status_day": "D-11",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612160045",
-      "first_seen_at": "2026-12-17 18:25:48 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -80,11 +65,11 @@
       "reception_period": "12.09~01.03",
       "evaluation_period": "12.09~01.03",
       "announcement_date": "-",
-      "status_day": "D-15",
+      "status_day": "D-14",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612090033",
       "first_seen_at": "2026-12-18 13:39:31 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -95,11 +80,11 @@
       "reception_period": "12.01~01.15",
       "evaluation_period": "01.18~03.15",
       "announcement_date": "03.26",
-      "status_day": "D-27",
+      "status_day": "D-26",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612180016",
       "first_seen_at": "2026-12-18 19:59:52 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -110,11 +95,11 @@
       "reception_period": "12.18~01.31",
       "evaluation_period": "02.01~02.07",
       "announcement_date": "02.08",
-      "status_day": "D-43",
+      "status_day": "D-42",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612180014",
       "first_seen_at": "2026-12-18 19:59:52 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -125,11 +110,11 @@
       "reception_period": "12.18~02.09",
       "evaluation_period": "12.18~02.09",
       "announcement_date": "-",
-      "status_day": "D-52",
+      "status_day": "D-51",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150008",
       "first_seen_at": "2026-12-17 11:41:36 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -140,11 +125,11 @@
       "reception_period": "12.09~02.28",
       "evaluation_period": "03.06",
       "announcement_date": "03.06",
-      "status_day": "D-71",
+      "status_day": "D-70",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612100007",
       "first_seen_at": "2026-12-18 13:39:31 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -155,11 +140,11 @@
       "reception_period": "12.07~12.28",
       "evaluation_period": "12.07~12.28",
       "announcement_date": "-",
-      "status_day": "D-9",
+      "status_day": "D-8",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612090009",
       "first_seen_at": "2026-12-17 11:41:36 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -170,11 +155,26 @@
       "reception_period": "12.08~12.28",
       "evaluation_period": "12.28~01.20",
       "announcement_date": "01.20",
-      "status_day": "D-9",
+      "status_day": "D-8",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612170004",
       "first_seen_at": "2026-12-17 11:41:36 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
+      "is_current": true
+    },
+    {
+      "title": "종로구의회 홍보용 캐릭터 공모전",
+      "category": "미술•디자인•웹툰",
+      "host": "종로구의회",
+      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+      "reception_period": "12.02~12.29",
+      "evaluation_period": "12.30~01.28",
+      "announcement_date": "01.29",
+      "status_day": "D-9",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035",
+      "first_seen_at": "2026-12-18 13:39:31 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -185,11 +185,11 @@
       "reception_period": "01.01~01.20",
       "evaluation_period": "01.01~01.31",
       "announcement_date": "12.31",
-      "status_day": "D-32",
+      "status_day": "D-31",
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160050",
       "first_seen_at": "2026-12-17 18:25:48 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
@@ -200,11 +200,11 @@
       "reception_period": "01.04~02.26",
       "evaluation_period": "01.04~02.26",
       "announcement_date": "03.31",
-      "status_day": "D-69",
+      "status_day": "D-68",
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612170021",
       "first_seen_at": "2026-12-18 19:59:52 KST",
-      "last_seen_at": "2026-12-19 20:41:17 KST",
+      "last_seen_at": "2026-12-20 01:44:45 KST",
       "is_current": true
     },
     {
