@@ -16,32 +16,17 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 0
+    "new_items_added_this_run": 3
   },
-  "generated_at": "2026-12-22 03:43:59 KST",
+  "generated_at": "2026-12-22 10:13:52 KST",
   "count": 50,
   "counts_by_status": {
-    "open": 9,
-    "upcoming": 1,
+    "open": 10,
+    "upcoming": 0,
     "other_current": 2,
     "archived": 38
   },
   "items": [
-    {
-      "title": "제2회 안양천 벚꽃 마라톤",
-      "category": "스포츠",
-      "host": "(사)대한생활체육연맹",
-      "target": "일반인",
-      "reception_period": "12.09~04.04",
-      "evaluation_period": "04.11",
-      "announcement_date": "04.11",
-      "status_day": "D-103",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612100010",
-      "first_seen_at": "2026-12-18 13:39:31 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
-      "is_current": true
-    },
     {
       "title": "2027 고래마라톤",
       "category": "스포츠",
@@ -54,7 +39,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612130013",
       "first_seen_at": "2026-12-21 10:54:41 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
+      "is_current": true
+    },
+    {
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+      "category": "사진•영상•영화제",
+      "host": "(주)아캐인",
+      "target": "고등학생 , 대학생 , 해당자 ▶",
+      "reception_period": "12.21~01.11",
+      "evaluation_period": "12.21~01.11",
+      "announcement_date": "-",
+      "status_day": "D-20",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612190003",
+      "first_seen_at": "2026-12-22 10:13:52 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -69,7 +69,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612130006",
       "first_seen_at": "2026-12-21 10:54:41 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -84,7 +84,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612180016",
       "first_seen_at": "2026-12-18 19:59:52 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -99,22 +99,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612180014",
       "first_seen_at": "2026-12-18 19:59:52 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
-      "is_current": true
-    },
-    {
-      "title": "2027 안양천 새봄맞이 마라톤",
-      "category": "스포츠",
-      "host": "(사)대한생활체육연맹",
-      "target": "일반인",
-      "reception_period": "12.09~02.28",
-      "evaluation_period": "03.06",
-      "announcement_date": "03.06",
-      "status_day": "D-68",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612100007",
-      "first_seen_at": "2026-12-18 13:39:31 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -129,7 +114,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612130009",
       "first_seen_at": "2026-12-21 10:54:41 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -144,7 +129,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612210038",
       "first_seen_at": "2026-12-21 17:35:15 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -159,22 +144,37 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612130008",
       "first_seen_at": "2026-12-21 10:54:41 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
-      "title": "2027 국제청소년환경미디어콘테스트",
-      "category": "사진•영상•영화제",
-      "host": "FEE KOREA",
-      "target": "초등학생 , 중학생 , 고등학생 , 대학생",
-      "reception_period": "01.04~02.26",
-      "evaluation_period": "01.04~02.26",
-      "announcement_date": "03.31",
-      "status_day": "D-66",
-      "status_text": "접수예정",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612170021",
-      "first_seen_at": "2026-12-18 19:59:52 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "title": "대경문화예술협회 실버가요제",
+      "category": "음악•콩쿠르•댄스",
+      "host": "대경문화예술협회",
+      "target": "일반인",
+      "reception_period": "12.03~12.31",
+      "evaluation_period": "01.09~01.31",
+      "announcement_date": "01.31",
+      "status_day": "D-9",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612160015",
+      "first_seen_at": "2026-12-22 10:13:52 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
+      "is_current": true
+    },
+    {
+      "title": "이머시브 뮤지컬 < Dear. > 배우 모집",
+      "category": "요리•뷰티•배우•오디션",
+      "host": "(주)스테이지랩코리아",
+      "target": "일반인",
+      "reception_period": "12.14~12.31",
+      "evaluation_period": "12.14~12.31",
+      "announcement_date": "-",
+      "status_day": "D-9",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612150004",
+      "first_seen_at": "2026-12-22 10:13:52 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -189,7 +189,7 @@
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612130015",
       "first_seen_at": "2026-12-21 10:54:41 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
@@ -204,7 +204,7 @@
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612110009",
       "first_seen_at": "2026-12-21 10:54:41 KST",
-      "last_seen_at": "2026-12-22 03:43:59 KST",
+      "last_seen_at": "2026-12-22 10:13:52 KST",
       "is_current": true
     },
     {
