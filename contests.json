@@ -16,14 +16,14 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 9
+    "new_items_added_this_run": 4
   },
-  "generated_at": "2026-12-23 10:36:24 KST",
+  "generated_at": "2026-12-23 17:31:10 KST",
   "count": 50,
   "counts_by_status": {
-    "open": 10,
-    "upcoming": 0,
-    "other_current": 2,
+    "open": 9,
+    "upcoming": 2,
+    "other_current": 1,
     "archived": 38
   },
   "items": [
@@ -39,7 +39,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612160009",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -54,7 +54,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612160024",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -69,37 +69,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612160018",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
-      "title": "VIVID RE:PLAY 2.5 AI 영상 공모전",
-      "category": "사진•영상•영화제",
-      "host": "(주)아캐인 (ARKAIN)",
-      "target": "중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 해당자 ▶",
-      "reception_period": "12.21~01.11",
-      "evaluation_period": "01.11~01.20",
-      "announcement_date": "01.21",
-      "status_day": "D-19",
+      "title": "내 친구 미호",
+      "category": "요리•뷰티•배우•오디션",
+      "host": "좋은공연사",
+      "target": "해당자 ▶",
+      "reception_period": "12.23~01.15",
+      "evaluation_period": "01.16~01.20",
+      "announcement_date": "12.22",
+      "status_day": "D-23",
       "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612220026",
-      "first_seen_at": "2026-12-22 16:50:25 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
-      "is_current": true
-    },
-    {
-      "title": "'학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전",
-      "category": "문학•문예",
-      "host": "아이누리",
-      "target": "일반인 , 해당자 ▶",
-      "reception_period": "12.16~01.13",
-      "evaluation_period": "01.14~02.09",
-      "announcement_date": "02.10",
-      "status_day": "D-21",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160027",
-      "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612230005",
+      "first_seen_at": "2026-12-23 17:31:10 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -114,22 +99,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612220024",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
-      "is_current": true
-    },
-    {
-      "title": "2027 YG AUDITION TOUR",
-      "category": "요리•뷰티•배우•오디션",
-      "host": "YG엔터테인먼트",
-      "target": "초등학생 , 중학생 , 고등학생 , 해당자 ▶",
-      "reception_period": "12.07~01.18",
-      "evaluation_period": "01.25~02.28",
-      "announcement_date": "02.28",
-      "status_day": "D-26",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612220027",
-      "first_seen_at": "2026-12-22 16:50:25 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -144,7 +114,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612160016",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -159,7 +129,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612220028",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
+      "is_current": true
+    },
+    {
+      "title": "청년 예술가 도전 프로젝트 BOOST 100",
+      "category": "미술•디자인•웹툰",
+      "host": "MnJ문화복지재단",
+      "target": "해당자 ▶",
+      "reception_period": "12.08~02.01",
+      "evaluation_period": "02.01~03.05",
+      "announcement_date": "03.05",
+      "status_day": "D-40",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230020",
+      "first_seen_at": "2026-12-23 17:31:10 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -174,7 +159,37 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220029",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
+      "is_current": true
+    },
+    {
+      "title": "2027 데뷔캔버스 1기 신인 작가 모집",
+      "category": "미술•디자인•웹툰",
+      "host": "주식회사 케이베스트투어",
+      "target": "대학생 , 대학원생 , 일반인 , 해당자 ▶",
+      "reception_period": "01.04~01.24",
+      "evaluation_period": "01.25~01.30",
+      "announcement_date": "01.31",
+      "status_day": "D-32",
+      "status_text": "접수예정",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230001",
+      "first_seen_at": "2026-12-23 17:31:10 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
+      "is_current": true
+    },
+    {
+      "title": "제13회 아트인더글라스 작가 공모전 : 시각예술 전 분야",
+      "category": "미술•디자인•웹툰",
+      "host": "(주)와이넬",
+      "target": "해당자 ▶",
+      "reception_period": "01.01~01.29",
+      "evaluation_period": "01.30~02.04",
+      "announcement_date": "02.05",
+      "status_day": "D-37",
+      "status_text": "접수예정",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230006",
+      "first_seen_at": "2026-12-23 17:31:10 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
@@ -189,22 +204,7 @@
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160010",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
-      "is_current": true
-    },
-    {
-      "title": "제1회 SCC홀 서초 전국 아마추어 콩쿠르",
-      "category": "음악•콩쿠르•댄스",
-      "host": "엠매니지먼트",
-      "target": "유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인",
-      "reception_period": "12.22~03.03",
-      "evaluation_period": "03.06",
-      "announcement_date": "03.06",
-      "status_day": "",
-      "status_text": "심사대기",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612220022",
-      "first_seen_at": "2026-12-22 16:50:25 KST",
-      "last_seen_at": "2026-12-23 10:36:24 KST",
+      "last_seen_at": "2026-12-23 17:31:10 KST",
       "is_current": true
     },
     {
