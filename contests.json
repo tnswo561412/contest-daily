@@ -16,9 +16,9 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 0
+    "new_items_added_this_run": 4
   },
-  "generated_at": "2026-12-24 06:27:33 KST",
+  "generated_at": "2026-12-24 10:46:00 KST",
   "count": 50,
   "counts_by_status": {
     "open": 8,
@@ -28,18 +28,18 @@
   },
   "items": [
     {
-      "title": "프뢰벨 창립 50주년 기념 가족사랑 공모전",
-      "category": "사진•영상•영화제",
-      "host": "프뢰벨",
-      "target": "일반인 , 해당자 ▶",
-      "reception_period": "12.14~01.03",
-      "evaluation_period": "12.14~01.03",
-      "announcement_date": "-",
+      "title": "CAU AI 창업 해커톤",
+      "category": "아이디어•건축•창업",
+      "host": "(주)스타트런",
+      "target": "대학생 , 대학원생",
+      "reception_period": "12.22~01.03",
+      "evaluation_period": "01.09~01.10",
+      "announcement_date": "01.10",
       "status_day": "D-10",
       "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612160009",
-      "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612220042",
+      "first_seen_at": "2026-12-24 10:46:00 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -54,22 +54,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612160018",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
-      "title": "2027 아산 이봉주 희망나눔 마라톤",
-      "category": "스포츠",
-      "host": "주식회사 오소컴퍼니",
-      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "12.15~04.30",
-      "evaluation_period": "05.16",
-      "announcement_date": "05.16",
-      "status_day": "D-127",
+      "title": "2027 RE:SSO 스토리 공모전",
+      "category": "문학•문예",
+      "host": "RE:SSO",
+      "target": "해당자 ▶",
+      "reception_period": "12.18~01.10",
+      "evaluation_period": "12.18~01.10",
+      "announcement_date": "-",
+      "status_day": "D-17",
       "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612160024",
-      "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612170005",
+      "first_seen_at": "2026-12-24 10:46:00 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -84,22 +84,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612230005",
       "first_seen_at": "2026-12-23 17:31:10 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
-      "title": "디스코걸즈",
-      "category": "요리•뷰티•배우•오디션",
-      "host": "좋은공연사",
-      "target": "해당자 ▶",
-      "reception_period": "12.22~01.15",
-      "evaluation_period": "01.16~01.20",
-      "announcement_date": "01.20",
-      "status_day": "D-22",
+      "title": "'인간관계 유통기한' 공모전",
+      "category": "문학•문예",
+      "host": "루프웍스",
+      "target": "일반인 , 해당자 ▶",
+      "reception_period": "12.14~01.24",
+      "evaluation_period": "12.14~01.24",
+      "announcement_date": "-",
+      "status_day": "D-31",
       "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612220024",
-      "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220009",
+      "first_seen_at": "2026-12-24 10:46:00 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -114,7 +114,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612160016",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -129,7 +129,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612220028",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -144,7 +144,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230020",
       "first_seen_at": "2026-12-23 17:31:10 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -159,7 +159,7 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230001",
       "first_seen_at": "2026-12-23 17:31:10 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -174,22 +174,22 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230006",
       "first_seen_at": "2026-12-23 17:31:10 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
-      "title": "파워그래핀동전패치 단상자 디자인 공모전",
-      "category": "미술•디자인•웹툰",
-      "host": "주식회사 금산패드",
-      "target": "대학생",
-      "reception_period": "12.15~12.30",
-      "evaluation_period": "12.15~12.30",
-      "announcement_date": "-",
-      "status_day": "D-6",
+      "title": "나는 이렇게 공부했다! 회계·세법 비밀 노트 공모전",
+      "category": "학문•과학•IT",
+      "host": "세종사이버대학교",
+      "target": "일반인",
+      "reception_period": "11.01~12.31",
+      "evaluation_period": "01.01~01.05",
+      "announcement_date": "01.06",
+      "status_day": "D-7",
       "status_text": "마감임박",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160010",
-      "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612170007",
+      "first_seen_at": "2026-12-24 10:46:00 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
@@ -204,7 +204,7 @@
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220029",
       "first_seen_at": "2026-12-23 10:36:24 KST",
-      "last_seen_at": "2026-12-24 06:27:33 KST",
+      "last_seen_at": "2026-12-24 10:46:00 KST",
       "is_current": true
     },
     {
