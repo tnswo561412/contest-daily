@@ -16,9 +16,9 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 0
+    "new_items_added_this_run": 1
   },
-  "generated_at": "2026-12-25 06:09:20 KST",
+  "generated_at": "2026-12-25 10:36:34 KST",
   "count": 50,
   "counts_by_status": {
     "open": 9,
@@ -39,7 +39,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240020",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -54,7 +54,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240029",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -69,7 +69,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240023",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -84,7 +84,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240030",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -99,7 +99,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240009",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -114,22 +114,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220009",
       "first_seen_at": "2026-12-24 10:46:00 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
-      "is_current": true
-    },
-    {
-      "title": "2027 브릴리언트 인터내셔널 뮤직 콩쿠르",
-      "category": "음악•콩쿠르•댄스",
-      "host": "브릴리언트 뮤직 아카데미",
-      "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-      "reception_period": "12.24~12.16",
-      "evaluation_period": "12.24~12.16",
-      "announcement_date": "12.18",
-      "status_day": "D-356",
-      "status_text": "접수중",
-      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240011",
-      "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -144,7 +129,7 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240021",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -159,7 +144,22 @@
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240008",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
+      "is_current": true
+    },
+    {
+      "title": "CAU AI 창업 해커톤",
+      "category": "아이디어•건축•창업",
+      "host": "(주)스타트런",
+      "target": "대학생 , 대학원생",
+      "reception_period": "12.22~01.03",
+      "evaluation_period": "01.09~01.10",
+      "announcement_date": "01.10",
+      "status_day": "D-9",
+      "status_text": "접수중",
+      "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612220042",
+      "first_seen_at": "2026-12-25 10:36:34 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -174,7 +174,7 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240005",
       "first_seen_at": "2026-12-24 17:29:41 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -189,7 +189,7 @@
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612240007",
       "first_seen_at": "2026-12-25 00:53:13 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
@@ -204,7 +204,7 @@
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612170007",
       "first_seen_at": "2026-12-24 10:46:00 KST",
-      "last_seen_at": "2026-12-25 06:09:20 KST",
+      "last_seen_at": "2026-12-25 10:36:34 KST",
       "is_current": true
     },
     {
