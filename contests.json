@@ -16,9 +16,9 @@
     "pages_collected": 1,
     "duplicate_page_detected": false,
     "site_total_pages_detected": 1,
-    "new_items_added_this_run": 2
+    "new_items_added_this_run": 0
   },
-  "generated_at": "2026-12-29 21:07:07 KST",
+  "generated_at": "2026-12-30 05:17:53 KST",
   "count": 50,
   "counts_by_status": {
     "open": 6,
@@ -35,11 +35,11 @@
       "reception_period": "12.11~01.10",
       "evaluation_period": "02.01~02.04",
       "announcement_date": "-",
-      "status_day": "D-12",
+      "status_day": "D-11",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612250001",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -50,11 +50,11 @@
       "reception_period": "12.17~01.10",
       "evaluation_period": "12.17~01.10",
       "announcement_date": "-",
-      "status_day": "D-12",
+      "status_day": "D-11",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612210027",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -65,11 +65,11 @@
       "reception_period": "12.18~01.11",
       "evaluation_period": "12.18~01.11",
       "announcement_date": "-",
-      "status_day": "D-13",
+      "status_day": "D-12",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612210025",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -80,11 +80,11 @@
       "reception_period": "12.29~01.31",
       "evaluation_period": "12.29~01.31",
       "announcement_date": "02.01",
-      "status_day": "D-33",
+      "status_day": "D-32",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612290012",
       "first_seen_at": "2026-12-29 21:07:07 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -95,11 +95,11 @@
       "reception_period": "12.21~02.14",
       "evaluation_period": "02.15~03.08",
       "announcement_date": "03.09",
-      "status_day": "D-47",
+      "status_day": "D-46",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612210023",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -110,11 +110,11 @@
       "reception_period": "12.28~02.28",
       "evaluation_period": "03.01~03.31",
       "announcement_date": "03.31",
-      "status_day": "D-61",
+      "status_day": "D-60",
       "status_text": "접수중",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612290033",
       "first_seen_at": "2026-12-29 21:07:07 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -125,11 +125,11 @@
       "reception_period": "01.01~12.05",
       "evaluation_period": "01.01~12.07",
       "announcement_date": "12.07",
-      "status_day": "D-341",
+      "status_day": "D-340",
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612280033",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -140,11 +140,11 @@
       "reception_period": "01.01~02.04",
       "evaluation_period": "02.05~03.11",
       "announcement_date": "03.12",
-      "status_day": "D-37",
+      "status_day": "D-36",
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031810001&str_no=202612210033",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -155,11 +155,11 @@
       "reception_period": "01.01~02.12",
       "evaluation_period": "02.13~03.18",
       "announcement_date": "03.19",
-      "status_day": "D-45",
+      "status_day": "D-44",
       "status_text": "접수예정",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290001",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -170,11 +170,11 @@
       "reception_period": "11.16~12.31",
       "evaluation_period": "11.16~12.31",
       "announcement_date": "-",
-      "status_day": "D-2",
+      "status_day": "D-1",
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220040",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -185,11 +185,11 @@
       "reception_period": "12.28~12.31",
       "evaluation_period": "12.28~12.31",
       "announcement_date": "12.31",
-      "status_day": "D-2",
+      "status_day": "D-1",
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
@@ -200,11 +200,11 @@
       "reception_period": "11.30~01.03",
       "evaluation_period": "01.13",
       "announcement_date": "01.31",
-      "status_day": "D-5",
+      "status_day": "D-4",
       "status_text": "마감임박",
       "detail_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612280032",
       "first_seen_at": "2026-12-29 12:31:27 KST",
-      "last_seen_at": "2026-12-29 21:07:07 KST",
+      "last_seen_at": "2026-12-30 05:17:53 KST",
       "is_current": true
     },
     {
